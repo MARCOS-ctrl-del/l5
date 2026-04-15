@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Wala | Unscripted Journeys from Bhubaneswar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4A373;
+            --espresso: #3E2723;
+            --white: #F5F5F5;
+            --accent: #E64A19;
+            --text: #2D2D2D;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--white); color: var(--text); line-height: 1.6; }
+
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--espresso); }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(62, 39, 35, 0.5), rgba(62, 39, 35, 0.5)), 
+                        url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero-content h1 { color: white; font-size: clamp(2.5rem, 8vw, 4.5rem); margin-bottom: 20px; animation: fadeIn 1s; }
+        .hero-content p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 30px; }
+
+        .btn {
+            padding: 18px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .btn-gold { background: var(--gold); color: var(--espresso); border: 2px solid var(--gold); }
+        .btn-outline { background: transparent; color: white; border: 2px solid white; margin-left: 10px; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+
+        /* Social Proof */
+        .social { padding: 40px; text-align: center; background: #fff; border-bottom: 1px solid #eee; }
+        .stars { color: #f1c40f; font-size: 1.2rem; }
+
+        /* Highlights */
+        .section { padding: 80px 20px; max-width: 1100px; margin: auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { 
+            background: white; 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            border-bottom: 4px solid var(--gold);
+        }
+        .card:hover { transform: translateY(-10px); }
+
+        /* Hook */
+        .offer-box {
+            background: var(--espresso);
+            color: white;
+            padding: 60px 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .offer-box h2 { color: var(--gold); font-size: 2.5rem; margin-bottom: 10px; }
+
+        /* Footer */
+        footer { background: #efebe9; padding: 60px 20px; text-align: center; }
+        .footer-info { margin: 20px 0; font-weight: 600; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+        @media (max-width: 600px) {
+            .btn-outline { margin-left: 0; margin-top: 15px; width: 100%; }
+            .btn-gold { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>DON'T JUST TRAVEL. FEEL EVERY MILE.</h1>
+            <p>Bhubaneswar's premier travel agency for unscripted adventures. Luxury vehicles for a budget-friendly escape.</p>
+            <a href="tel:6070509011" class="btn btn-gold">Plan My Escape</a>
+            <a href="#tours" class="btn btn-outline">Explore Trips</a>
+        </div>
+    </section>
+
+    <div class="social">
+        <div class="stars">★★★★★</div>
+        <p>"Trip Wala turned our weekend into a luxury expedition. The best for couples!" - <strong>TripAdvisor</strong></p>
+    </div>
+
+    <section class="section" id="tours">
+        <h2 style="text-align: center; margin-bottom: 50px;">Legendary Journeys</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>The Hidden Valley</h3>
+                <p>Whispers of aroma-filled streets and sunset-painted skies over untouched hills. Pure magic.</p>
+            </div>
+            <div class="card">
+                <h3>Coastal Drift</h3>
+                <p>Breeze-kissed shores and secret beaches in a plush, climate-controlled luxury SUV.</p>
+            </div>
+            <div class="card">
+                <h3>Midnight Chase</h3>
+                <p>For the students. Crisp mountain air and the thrill of unscripted starlit roads.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section">
+        <div class="offer-box">
+            <h2>START YOUR STORY</h2>
+            <p>FREE Gourmet Refreshments for the first 5 bookings of the week!</p>
+            <p><small>*Terms apply. Grab your luxury slot now.</small></p>
+        </div>
+    </div>
+
+    <footer>
+        <h2>Visit Our HQ</h2>
+        <p class="footer-info">Unit 7, Surya Nagar, Bhubaneswar (In front of Green Chilly)</p>
+        <p>Open Daily: 10:00am — 8:00pm</p>
+        <p>Call Us: 6070509011</p>
+        <br>
+        <a href="#" class="btn btn-gold">Get Directions</a>
+        <p style="margin-top: 50px; opacity: 0.5;">© 2026 Trip Wala. The Road is Waiting.</p>
+    </footer>
+
+</body>
+</html>
